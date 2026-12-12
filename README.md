@@ -4,15 +4,15 @@ Trying three different approaches on the [BloodMNIST](https://medmnist.com/) dat
 non-deep-learning baseline, a small CNN trained from scratch, and an ImageNet-pretrained ResNet-18 fine-tuned
 with `timm`. BloodMNIST is 17,092 blood-cell microscope images in 8 classes (11,959 train / 1,712 val / 3,421 test).
 
-Each approach lives on its own branch and reports through the same evaluation contract,
+Each approach was developed on its own branch, is now merged into `main` in its own folder, and reports through the same evaluation contract,
 [`common/evaluate.py`](common/evaluate.py). Each run picks its model on the **val** split, scores the **test**
 split once, and writes `results/<name>.json` with accuracy, macro-F1, one-vs-rest AUC, training time and parameter count.
 
-| Branch | Approach | Input |
+| Code (run from repo root) | Approach | Input |
 |---|---|---|
-| [`approach/classic`](../../tree/approach/classic) | Flatten pixels → PCA (50/100/200, whitened) → best of multinomial logistic regression or LightGBM, picked on val | 28×28 |
-| [`approach/cnn`](../../tree/approach/cnn) | 3 conv blocks (6 conv layers, 288k params), AdamW + cosine LR, flip/90° rotation augmentation, 40 epochs | 28×28 |
-| [`approach/transfer`](../../tree/approach/transfer) | `timm` ResNet-18 pretrained on ImageNet: head-only for 2 epochs, then full fine-tune; early-stopped at epoch 37 | 64×64 |
+| [`classical/`](classical/train.py) · `python -m classical.train` | Flatten pixels → PCA (50/100/200, whitened) → best of multinomial logistic regression or LightGBM, picked on val | 28×28 |
+| [`cnn/`](cnn/train.py) · `python -m cnn.train` | 3 conv blocks (6 conv layers, 288k params), AdamW + cosine LR, flip/90° rotation augmentation, 40 epochs | 28×28 |
+| [`transfer/`](transfer/train.py) · `python -m transfer.train` | `timm` ResNet-18 pretrained on ImageNet: head-only for 2 epochs, then full fine-tune; early-stopped at epoch 37 | 64×64 |
 
 ## Results
 
@@ -24,8 +24,8 @@ split once, and writes `results/<name>.json` with accuracy, macro-F1, one-vs-res
 
 ![Test accuracy against parameter count and training time for the three approaches](assets/accuracy_params_time.png)
 
-Regenerate the table and the plot with `python make_report.py`. It reads `worktrees/bake-*/results/*.json` and
-any `results/*.json` already merged to `main`.
+Regenerate the table and the plot with `python make_report.py`. It reads `results/*.json` (plus
+`worktrees/bake-*/results/*.json` if those worktrees are checked out). Training logs are in `logs/`.
 
 ## Which approach wins?
 
