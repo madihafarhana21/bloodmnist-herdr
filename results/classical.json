@@ -1,0 +1,8 @@
+{
+  "approach": "classical",
+  "accuracy": 0.8517977199649225,
+  "macro_f1": 0.8325736690584664,
+  "auc_ovr": 0.9808730827648628,
+  "train_seconds": 215.5,
+  "n_params": 577292
+}
