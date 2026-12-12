@@ -18,7 +18,7 @@ import torch.nn.functional as F
 from medmnist import BloodMNIST
 from torch.utils.data import DataLoader, TensorDataset
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common.evaluate import report  # noqa: E402
 
 SEED = 0
