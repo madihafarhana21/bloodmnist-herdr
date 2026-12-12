@@ -1,0 +1,8 @@
+{
+  "approach": "cnn_scratch",
+  "accuracy": 0.9736919029523531,
+  "macro_f1": 0.9718757973164642,
+  "auc_ovr": 0.9987344980959604,
+  "train_seconds": 1852.4,
+  "n_params": 288488
+}
