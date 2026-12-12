@@ -1,0 +1,42 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+params: 11,180,616  train/val/test: 11959/1712/3421  device: cpu
+epoch   1 [frozen]  train 1.3592  val 1.0455  val_acc 0.6799  lr 1.0e-03/0.0e+00  31s
+epoch   2 [frozen]  train 0.9150  val 0.8389  val_acc 0.7512  lr 1.0e-03/0.0e+00  67s
+-- backbone unfrozen
+epoch   3 [full]  train 0.7819  val 0.4004  val_acc 0.8703  lr 1.0e-03/1.0e-04  239s
+epoch   4 [full]  train 0.3245  val 0.2255  val_acc 0.9264  lr 1.0e-03/1.0e-04  427s
+epoch   5 [full]  train 0.2195  val 0.1629  val_acc 0.9463  lr 1.0e-03/1.0e-04  614s
+epoch   6 [full]  train 0.1677  val 0.1261  val_acc 0.9533  lr 1.0e-03/1.0e-04  803s
+epoch   7 [full]  train 0.1325  val 0.1020  val_acc 0.9614  lr 1.0e-03/1.0e-04  989s
+epoch   8 [full]  train 0.1070  val 0.0914  val_acc 0.9685  lr 1.0e-03/1.0e-04  1199s
+epoch   9 [full]  train 0.0996  val 0.0754  val_acc 0.9725  lr 1.0e-03/1.0e-04  1399s
+epoch  10 [full]  train 0.0871  val 0.0699  val_acc 0.9761  lr 1.0e-03/1.0e-04  1601s
+epoch  11 [full]  train 0.0698  val 0.0635  val_acc 0.9755  lr 1.0e-03/1.0e-04  1806s
+epoch  12 [full]  train 0.0626  val 0.0606  val_acc 0.9766  lr 1.0e-03/1.0e-04  1929s
+epoch  13 [full]  train 0.0615  val 0.0585  val_acc 0.9766  lr 1.0e-03/1.0e-04  2042s
+epoch  14 [full]  train 0.0575  val 0.0582  val_acc 0.9778  lr 1.0e-03/1.0e-04  2172s
+epoch  15 [full]  train 0.0462  val 0.0555  val_acc 0.9807  lr 1.0e-03/1.0e-04  2278s
+epoch  16 [full]  train 0.0441  val 0.0591  val_acc 0.9766  lr 1.0e-03/1.0e-04  2381s
+epoch  17 [full]  train 0.0402  val 0.0511  val_acc 0.9796  lr 1.0e-03/1.0e-04  2491s
+epoch  18 [full]  train 0.0392  val 0.0515  val_acc 0.9790  lr 1.0e-03/1.0e-04  2622s
+epoch  19 [full]  train 0.0361  val 0.0488  val_acc 0.9790  lr 1.0e-03/1.0e-04  2746s
+epoch  20 [full]  train 0.0370  val 0.0464  val_acc 0.9807  lr 1.0e-03/1.0e-04  2868s
+epoch  21 [full]  train 0.0283  val 0.0459  val_acc 0.9819  lr 1.0e-03/1.0e-04  2996s
+epoch  22 [full]  train 0.0280  val 0.0497  val_acc 0.9831  lr 1.0e-03/1.0e-04  3182s
+epoch  23 [full]  train 0.0253  val 0.0556  val_acc 0.9796  lr 1.0e-03/1.0e-04  3451s
+epoch  24 [full]  train 0.0245  val 0.0487  val_acc 0.9801  lr 5.0e-04/5.0e-05  3665s
+epoch  25 [full]  train 0.0206  val 0.0488  val_acc 0.9807  lr 5.0e-04/5.0e-05  3846s
+epoch  26 [full]  train 0.0222  val 0.0481  val_acc 0.9813  lr 5.0e-04/5.0e-05  4027s
+epoch  27 [full]  train 0.0197  val 0.0444  val_acc 0.9836  lr 5.0e-04/5.0e-05  4206s
+epoch  28 [full]  train 0.0216  val 0.0468  val_acc 0.9813  lr 5.0e-04/5.0e-05  4387s
+epoch  29 [full]  train 0.0165  val 0.0506  val_acc 0.9825  lr 5.0e-04/5.0e-05  4568s
+epoch  30 [full]  train 0.0171  val 0.0436  val_acc 0.9831  lr 5.0e-04/5.0e-05  4747s
+epoch  31 [full]  train 0.0139  val 0.0427  val_acc 0.9813  lr 5.0e-04/5.0e-05  4919s
+epoch  32 [full]  train 0.0166  val 0.0438  val_acc 0.9819  lr 5.0e-04/5.0e-05  5047s
+epoch  33 [full]  train 0.0141  val 0.0441  val_acc 0.9819  lr 5.0e-04/5.0e-05  5173s
+epoch  34 [full]  train 0.0136  val 0.0431  val_acc 0.9819  lr 2.5e-04/2.5e-05  5300s
+epoch  35 [full]  train 0.0112  val 0.0462  val_acc 0.9796  lr 2.5e-04/2.5e-05  5427s
+epoch  36 [full]  train 0.0117  val 0.0435  val_acc 0.9831  lr 2.5e-04/2.5e-05  5554s
+epoch  37 [full]  train 0.0110  val 0.0436  val_acc 0.9801  lr 1.3e-04/1.3e-05  5681s
+early stop at epoch 37 (best val loss 0.0427)
+{'approach': 'resnet18_transfer', 'accuracy': 0.9809997076878105, 'macro_f1': 0.9813081697585515, 'auc_ovr': 0.9988729805554104, 'train_seconds': 5681.4, 'n_params': 11180616}
