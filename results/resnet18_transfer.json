@@ -1,0 +1,8 @@
+{
+  "approach": "resnet18_transfer",
+  "accuracy": 0.9809997076878105,
+  "macro_f1": 0.9813081697585515,
+  "auc_ovr": 0.9988729805554104,
+  "train_seconds": 5681.4,
+  "n_params": 11180616
+}
